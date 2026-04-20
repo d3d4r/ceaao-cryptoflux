@@ -14,7 +14,7 @@ python-dotenv
 # PostgreSQL database adapter
 psycopg2-binary==2.9.9
 
-requests==2.21.0
+requests==2.33.0
 
 PyYAML==5.3.1
 
